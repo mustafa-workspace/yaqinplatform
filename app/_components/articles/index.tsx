@@ -1,4 +1,5 @@
 import Image from "next/image";
+import Link from "next/link";
 
 const featuredArticles = [
     {
@@ -92,7 +93,9 @@ export function ArticlesSection() {
                         ))}
 
                         <button className="mt-4 bg-secondary hover:bg-secondary/90 text-white font-bold py-3 px-6 rounded-lg w-full transition-colors text-lg">
-                            تصفح جميع مقالاتنا
+                            <Link href="/articles">
+                                <span>تصفح جميع مقالاتنا</span>
+                            </Link>
                         </button>
                     </div>
 
